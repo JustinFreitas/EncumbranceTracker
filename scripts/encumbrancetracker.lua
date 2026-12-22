@@ -529,7 +529,7 @@ function RemoveEffects(nodeCTEntry, aEffects, nodeEffectToKeep)
     for _,nodeEffect in pairs(DB.getChildren(nodeCTEntry, "effects")) do
         local sEffectLabel = DB.getValue(nodeEffect, "label", "")
 		if nodeEffect ~= nodeEffectToKeep and matchAny(sEffectLabel, aEffects) then
-            nodeEffect.delete()
+            DB.deleteNode(nodeEffect)
 		end
 	end
 end
