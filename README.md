@@ -74,6 +74,8 @@ Located under the **Options** window in the **EncumbranceTracker (GM)** section:
 
 ## Version History
 
+* **v1.6.3** (December 2026):
+  * Migrated legacy `nodeEffect.delete()` call to `DB.deleteNode(nodeEffect)` for modern FGU compatibility.
 * **v1.6.2** (October 2026):
   * Added database fallback for encumbrance option helpers.
   * Standardized build package script and Forge documentation.
